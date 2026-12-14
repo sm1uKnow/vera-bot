@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: vera-bot
+    runtime: docker
+    plan: free
+    healthCheckPath: /v1/healthz
+    envVars:
+      - key: BOT_TEAM_NAME
+        value: Sagar
+      - key: BOT_TEAM_MEMBERS
+        value: Sagar
+      - key: BOT_CONTACT_EMAIL
+        value: sagar.ug23@nsut.ac.in
+      - key: LLM_PROVIDER      # optional: gemini | openai | anthropic | groq
+        sync: false
+      - key: LLM_API_KEY       # optional
+        sync: false
